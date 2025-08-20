@@ -14,4 +14,5 @@ mvn org.apache.maven.plugins:maven-dependency-plugin:3.8.1:get -Dartifact=com.go
 mvn org.apache.maven.plugins:maven-dependency-plugin:3.8.1:get -Dartifact=org.jspecify:jspecify:1.0.0
 mvn org.apache.maven.plugins:maven-dependency-plugin:3.8.1:get -Dartifact=com.google.errorprone:error_prone_annotations:2.33.0
 cd /tmp && wget https://mirror.bazel.build/bazel_java_tools/releases/java/v14.0/java_tools_linux-v14.0.zip && unzip java_tools_linux-v14.0.zip java_tools/turbine_direct_graal
-$HOME/cmdline-tools/bin/sdkmanager --sdk_root=$HOME/android-sdk-linux "platforms;android-35"
+# manually download sdkmanager cmdline-tools, then
+/tmp/kotlinc-benchmark/cmdline-tools/bin/sdkmanager --sdk_root=/tmp/kotlinc-benchmark/android-sdk-linux "platforms;android-35"

@@ -10,4 +10,4 @@
 # or implied. See the License for the specific language governing permissions and limitations under
 # the License.
 
-rm -f /tmp/out.jar && time $HOME/kotlin-compiler-2.1.20/kotlinc/bin/kotlinc -no-jdk -classpath $HOME/android-sdk-linux/platforms/android-35/android.jar -d /tmp/out.jar *.kt
+rm -f /tmp/out.jar && time /tmp/kotlinc-benchmark/kotlinc-2.3-header/kotlinc/bin/kotlinc -no-jdk -classpath /tmp/kotlinc-benchmark/android-sdk-linux/platforms/android-35/android.jar -d /tmp/out.jar *.kt
